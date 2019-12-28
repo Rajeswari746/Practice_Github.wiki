@@ -24,7 +24,7 @@
 
  ![FutureThink](https://user-images.githubusercontent.com/59302789/71540388-bdc2f280-296f-11ea-88b5-ef036f6c67e1.jpg)   
 
-<table border="1">
+<table border="1" width="100">
 	<tr>
 		<th>Item</th>
 		<th>Quantity</th>
@@ -43,8 +43,7 @@
 		<td>$3.00</td>
 		<td>$6.00</td>
 	</tr>
-</table>  
-
+</table> 
 <img src="https://octodex.github.com/images/yaktocat.png alt="Kitten"
 	title="A cute kitten" width="150" height="100" />
 
