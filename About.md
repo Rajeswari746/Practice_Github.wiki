@@ -18,11 +18,11 @@
 ***  
    
 **Tables creation**  
-|  S.NO  |    NAME    |  SALARY |  
-|----------|-------------|------|  
-| 1 |  Raji  | 5000 |  
-| 2 |  Manasa  | 6000 |  
-| 3 | Jhansi | 7000 |     
+|   S.NO   |   NAME   |   SALARY   |       
+|----------|----------|------------|       
+|     1    |   Raji   |    5000    |       
+|     2    |  Manasa  |    6000    |     
+|     3    |  Jhansi  |    7000    |         
 
  ![FutureThink](https://user-images.githubusercontent.com/59302789/71540388-bdc2f280-296f-11ea-88b5-ef036f6c67e1.jpg)   
 
