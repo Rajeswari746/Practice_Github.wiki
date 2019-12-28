@@ -4,7 +4,7 @@ It's very easy to make some words **bold** and other words *italic* with Markdow
 You can even [link to Google!](http://google.com)   
 If you want to embed images, this is how you do it:  
 
-![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png "Image1" style=align:center")   
+![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png "Image1")   
 ![Foundation](https://user-images.githubusercontent.com/59302789/71540336-134acf80-296f-11ea-8b21-177895e98150.png)  
 
 * Unorder List1  
