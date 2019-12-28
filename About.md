@@ -43,7 +43,9 @@
 		<td>6000</td>
 		<td>1000</td>
 	</tr>
-</table> 
+</table>  
+
+<p style="color: red">This text is Red </p>
 <img src="https://octodex.github.com/images/yaktocat.png alt="Kitten"
 	title="A cute kitten" width="150" height="100" />
 
