@@ -21,12 +21,13 @@
 
 ***  
    
-**Tables creation**  
-|   S.NO   |   NAME   |   SALARY   |       
-|----------|----------|------------|       
-|     1    |   Raji   |    5000    |       
-|     2    |  Manasa  |    6000    |     
-|     3    |  Jhansi  |    7000    |      
+###Tables creation  
+You can include other inline Markdown within each table cell (such as links, bold, italics, or strikethrough:
+
+| Name | Description          |
+| ------------- | ----------- |
+| Help          | ~~Display the~~ help window.|
+| Close         | _Closes_ a window     |
 
 <p>&nbsp;</p>  
        
@@ -53,7 +54,9 @@
 	</tr>
 </table>  
 
-<p style="color:red">This text is Red </p>
+<p style="color:red;">This text is Red </p>
+<img src="//dotcms.com/images/logo.png" alt="dotCMS logo">
+
 <img src="https://octodex.github.com/images/yaktocat.png alt="Kitten"
 	title="A cute kitten" width="150" height="100" />
 
