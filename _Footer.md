@@ -1,1 +1,1 @@
-<p> www.google.com </p>  
+<p align="center" style="background-color:blue;"> www.google.com </p>  
