@@ -54,10 +54,10 @@ You can include other inline Markdown within each table cell (such as links, bol
 	</tr>
 </table>  
 
-<p style="color:red;">This text is Red </p>
-<img src="//dotcms.com/images/logo.png" alt="dotCMS logo">
+<p style="color:red;">This text is Red </p>   
 
-<img src="https://octodex.github.com/images/yaktocat.png alt="Kitten"
-	title="A cute kitten" width="150" height="100" />
+![Computers](https://user-images.githubusercontent.com/59302789/71541451-29f92280-297f-11ea-8087-c48f3ec2e6f8.jpg)   
+
+<img src="https://user-images.githubusercontent.com/59302789/71541451-29f92280-297f-11ea-8087-c48f3ec2e6f8.jpg alt="Computers"	title="Software" width="150" height="100" />
 
 
