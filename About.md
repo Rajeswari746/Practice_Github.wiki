@@ -45,7 +45,7 @@
 	</tr>
 </table>  
 
-<p style="color: red">This text is Red </p>
+<p style="color:red">This text is Red </p>
 <img src="https://octodex.github.com/images/yaktocat.png alt="Kitten"
 	title="A cute kitten" width="150" height="100" />
 
