@@ -58,6 +58,6 @@ You can include other inline Markdown within each table cell (such as links, bol
 
 ![Computers](https://user-images.githubusercontent.com/59302789/71541451-29f92280-297f-11ea-8087-c48f3ec2e6f8.jpg)   
 
-<p align="right"><img src="https://user-images.githubusercontent.com/59302789/71541451-29f92280-297f-11ea-8087-c48f3ec2e6f8.jpg alt="Computers" title="Software" width="200" height="100" /></p>
+<p align="right"><img src="https://user-images.githubusercontent.com/59302789/71541451-29f92280-297f-11ea-8087-c48f3ec2e6f8.jpg" alt="Computers" title="Software" width="100" height="50" /></p>
 
 
