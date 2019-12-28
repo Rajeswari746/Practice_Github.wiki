@@ -24,24 +24,24 @@
 
  ![FutureThink](https://user-images.githubusercontent.com/59302789/71540388-bdc2f280-296f-11ea-88b5-ef036f6c67e1.jpg)   
 
-<table border="1" width="100">
+<table>
 	<tr>
-		<th>Item</th>
-		<th>Quantity</th>
-		<th>Rate</th>
-		<th>Cost</th>
+		<th>S.NO</th>
+		<th>Names</th>
+		<th>Salary</th>
+		<th>Bonus</th>
 	</tr>
 	<tr>
-		<td>Candy</td>
-		<td>10</td>
-		<td>$.50</td>
-		<td>$5.00</td>
+		<td>4</td>
+		<td>Raji</td>
+		<td>5000</td>
+		<td>1000</td>
 	</tr>
 	<tr>
-		<td>Toothpaste</td>
-		<td>2</td>
-		<td>$3.00</td>
-		<td>$6.00</td>
+		<td>6</td>
+		<td>Jhansi</td>
+		<td>6000</td>
+		<td>1000</td>
 	</tr>
 </table> 
 <img src="https://octodex.github.com/images/yaktocat.png alt="Kitten"
