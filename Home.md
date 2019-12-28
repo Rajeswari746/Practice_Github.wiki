@@ -19,7 +19,8 @@ If you want to embed images, this is how you do it:
  > We're living the future so
  > the present is our past.  
 
-** Tables creation **
-| Tables | Are | Cool |
-|----------|:-------------:|------:|
-| col 1 is| left-aligned | $1600 |
+**Tables creation**
+ Table 1 | Table 2  
+------------|-----------   
+   
+| Table 1 Content| Table 2 Content |   
