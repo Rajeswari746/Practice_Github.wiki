@@ -1,6 +1,6 @@
 # This is About Page   
 
-[Github](www.github.com)      
+[Visit GitHub!](https://www.github.com)        
 <p>&nbsp;</p>  
 
 ![Foundation](https://user-images.githubusercontent.com/59302789/71540336-134acf80-296f-11ea-8b21-177895e98150.png)   
