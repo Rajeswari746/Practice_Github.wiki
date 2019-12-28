@@ -22,8 +22,29 @@
 | 2 |  Manasa  | 6000 |  
 | 3 | Jhansi | 7000 |     
 
- ![FutureThink](https://user-images.githubusercontent.com/59302789/71540388-bdc2f280-296f-11ea-88b5-ef036f6c67e1.jpg)  
-    
+ ![FutureThink](https://user-images.githubusercontent.com/59302789/71540388-bdc2f280-296f-11ea-88b5-ef036f6c67e1.jpg)   
+
+<table border="1">
+	<tr>
+		<th>Item</th>
+		<th>Quantity</th>
+		<th>Rate</th>
+		<th>Cost</th>
+	</tr>
+	<tr>
+		<td>Candy</td>
+		<td>10</td>
+		<td>$.50</td>
+		<td>$5.00</td>
+	</tr>
+	<tr>
+		<td>Toothpaste</td>
+		<td>2</td>
+		<td>$3.00</td>
+		<td>$6.00</td>
+	</tr>
+</table>  
+
 <img src="https://octodex.github.com/images/yaktocat.png alt="Kitten"
 	title="A cute kitten" width="150" height="100" />
 
