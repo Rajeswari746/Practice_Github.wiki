@@ -28,7 +28,7 @@ If you want to embed images, this is how you do it:
 | 2 |  Manasa  | 6000 |  
 | 3 | Jhansi | 7000 |     
 
- ![FutureThink](https://user-images.githubusercontent.com/59302789/71540388-bdc2f280-296f-11ea-88b5-ef036f6c67e1.jpg)  
+ ![FutureThink](https://user-images.githubusercontent.com/59302789/71540388-bdc2f280-296f-11ea-88b5-ef036f6c67e1.jpg) width="100" height="70"    
 <img src="https://octodex.github.com/images/yaktocat.png alt="Kitten"
 	title="A cute kitten" width="150" height="100" />
 
