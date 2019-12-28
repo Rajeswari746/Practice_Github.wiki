@@ -29,5 +29,7 @@ If you want to embed images, this is how you do it:
 | 3 | Jhansi | 7000 |     
 
 <img src="https://octodex.github.com/images/yaktocat.png alt="Kitten"
+title="A cute kitten" width="150" height="100" />  
+<img src="https://octodex.github.com/images/yaktocat.png alt="Kitten"
 	title="A cute kitten" width="150" height="100" />
 
