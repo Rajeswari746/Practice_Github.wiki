@@ -7,5 +7,5 @@
 
 [![IMAGE ALT TEXT HERE](https://user-images.githubusercontent.com/59302789/71612560-412a5100-2bc7-11ea-9c65-947dac3e4a58.png)](http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE)     
 
-**Only image (markdown code)
+**Only image (markdown code)  
 ![Presentation](https://user-images.githubusercontent.com/59302789/71612560-412a5100-2bc7-11ea-9c65-947dac3e4a58.png)
