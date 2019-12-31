@@ -6,7 +6,23 @@
 
 [![IMAGE ALT TEXT HERE](https://user-images.githubusercontent.com/59302789/71612560-412a5100-2bc7-11ea-9c65-947dac3e4a58.png)](https://www.youtube.com/watch?v=6A5EpqqDOdk)       
 
-**Only image (markdown code)   
+**Only Image (markdown code)   
 <p> &nbsp; </p>   
 
-![Presentation](https://user-images.githubusercontent.com/59302789/71612560-412a5100-2bc7-11ea-9c65-947dac3e4a58.png)   
+![Presentation](https://user-images.githubusercontent.com/59302789/71612560-412a5100-2bc7-11ea-9c65-947dac3e4a58.png)    
+
+
+If you have to insert code in your document you have tree choiches:
+
+ 1. inline code like this: `*Hello* **world!**"`
+ 2. fenced code blocks (you may use ` ``` ` or `~~~` 
+   as delimiters): 
+``` markdown
+*Hello* **world!**
+```
+ 3. indented code blocks
+
+
+    *Hello* 
+    
+    **world** 
