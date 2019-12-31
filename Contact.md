@@ -34,4 +34,8 @@ Text between `<` and `>` that looks like an HTML tag is parsed as a raw HTML tag
 some examples
   -`&amp;`  &amp;  
   -`&copy;` &copy;   
-  -`&rarr;` &rarr;  
+  -`&rarr;` &rarr;   
+
+**Escaping**  
+If you have to write something that would result in a Markdown vaild syntax, you can escape the first character of your expression (you may also escape any other punctuation character) with a`\`   
+\*not emphasized\*   
