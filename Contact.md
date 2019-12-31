@@ -50,3 +50,6 @@ If you have to write something that would result in a Markdown vaild syntax, you
 **Markdown also supports reference style links.**   
 [link1]: http://test1.com/ "Cool!"    
 [link2]: http://test2.com/ "Alright!"   
+
+**Images are done the same way as links but with an exclamation point in front!**  
+![This is the alt-attribute for my image](http://imgur.com/myimage.jpg "An optional title")   
