@@ -45,3 +45,4 @@ If you have to write something that would result in a Markdown vaild syntax, you
 1\.not a list  
 \*not a list  
 \#not a header  
+\[foo]:/url "not a referance"  
