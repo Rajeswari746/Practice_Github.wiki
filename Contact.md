@@ -26,5 +26,6 @@ If you have to insert code in your document you have tree choiches:
     *Hello* 
     
     **world**  
-With this markup you can obtain *simple emhpasis* (usually rendered in italic text), **strong emphasis** (usually rendered in bold text), `source code` text (usually rendered in monospaced text), or ~~strikethrough~~ text (usually rendered with a line through   
+With this markup you can obtain *simple emhpasis* (usually rendered in italic text), **strong emphasis** (usually rendered in bold text), `source code` text (usually rendered in monospaced text), or ~~strikethrough~~ text (usually rendered with a line through     
+
 Text between `<` and `>` that looks like an HTML tag is parsed as a raw HTML tag and will be rendered in HTML   
