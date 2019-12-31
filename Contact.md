@@ -52,4 +52,4 @@ If you have to write something that would result in a Markdown vaild syntax, you
 [link2]: http://test2.com/ "Alright!"   
 
 **Images are done the same way as links but with an exclamation point in front!**     
-![MSC](https://user-images.githubusercontent.com/59302789/71616450-56f64100-2bdc-11ea-8e7d-bbc035b1e9b8.png "An MSC image")    
+![MSC](https://user-images.githubusercontent.com/59302789/71616450-56f64100-2bdc-11ea-8e7d-bbc035b1e9b8.png "An MSC image" width="250" height="100")     
