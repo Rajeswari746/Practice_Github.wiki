@@ -31,3 +31,7 @@ With this markup you can obtain *simple emhpasis* (usually rendered in italic te
 Text between `<` and `>` that looks like an HTML tag is parsed as a raw HTML tag and will be rendered in HTML   
 
 **Entities**  
+some examples
+  -`&amp;`  &amp;  
+  -`&copy;` &copy;   
+  -`&rarr;` &rarr;  
