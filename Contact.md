@@ -43,3 +43,5 @@ If you have to write something that would result in a Markdown vaild syntax, you
 \[not a link](/foo)   
 \`not code`  
 1\.not a list  
+\*not a list  
+\#not a header  
