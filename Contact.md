@@ -41,4 +41,4 @@ If you have to write something that would result in a Markdown vaild syntax, you
 \*not emphasized\*   
 \<br> not a tage  
 \[not a link](/foo)   
-\
+\`not code`  
