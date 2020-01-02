@@ -24,10 +24,10 @@
 ###Tables creation  
 You can include other inline Markdown within each table cell (such as links, bold, italics, or strikethrough:
 
-| Name | Description          |
-| ------------- | ----------- |
-| Help          | ~~Display the~~ help window.|
-| Close         | _Closes_ a window     |
+| Name | Description          |  
+| ------------- : | : ----------- :|  
+| Help          | ~~Display the~~ help window.|   
+| Close         | _Closes_ a window     |   
 
 <p>&nbsp;</p>  
        
