@@ -58,3 +58,8 @@ You can tell GitHub to ignore (or escape) Markdown formatting by using \ before 
 You can rename  \*our new project\* to \*our old project\*   
 <p> This is Soft line break </p>  
 <p> This is Hard line<br> break </p>    
+
+<p><a href="http://www.google.com/search?q=Markup+(business)">www.google.com/search?q=Markup+(business)</a></p>
+<p><a href="http://www.google.com/search?q=Markup+(business)">www.google.com/search?q=Markup+(business)</a>))</p>
+<p>(<a href="http://www.google.com/search?q=Markup+(business)">www.google.com/search?q=Markup+(business)</a>)</p>
+<p>(<a href="http://www.google.com/search?q=Markup+(business)">www.google.com/search?q=Markup+(business)</a></p>
