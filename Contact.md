@@ -4,7 +4,10 @@
 
 **Video with image of Markdown code**    
 
-[![IMAGE ALT TEXT HERE](https://user-images.githubusercontent.com/59302789/71612560-412a5100-2bc7-11ea-9c65-947dac3e4a58.png)](https://www.youtube.com/watch?v=6A5EpqqDOdk)       
+[![Intel CLP-1](https://user-images.githubusercontent.com/59302789/71653049-61d1e280-2d50-11ea-97f1-c55c1011adee.png)](https://www.youtube.com/watch?v=6A5EpqqDOdk)   
+
+![140x90_Intel CLP-1](https://user-images.githubusercontent.com/59302789/71653049-61d1e280-2d50-11ea-97f1-c55c1011adee.png)
+    
 
 **Only Image (markdown code)   
 <p> &nbsp; </p>   
