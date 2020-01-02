@@ -56,5 +56,5 @@ If you have to write something that would result in a Markdown vaild syntax, you
 
 You can tell GitHub to ignore (or escape) Markdown formatting by using \ before the Markdown character.  
 You can rename  \*our new project\* to \*our old project\*   
-<p> This is Soft line break </p>
-<p> This is Hard line<br> break </p>  
+<p> This is Soft line break </p>  
+<p> This is Hard line<br> break </p>    
