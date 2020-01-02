@@ -4,17 +4,17 @@
 
 <p> <a href="https://www.youtube.com/watch?v=6A5EpqqDOdk" target="_blank"><img src="https://user-images.githubusercontent.com/59302789/71653049-61d1e280-2d50-11ea-97f1-c55c1011adee.png" alt="Intel CLP Image" width="240" height="170" /> </a> </p>  
 
-**Video with image of Markdown code**    
+**Video with image of Markdown code**      
 
-![Image](https://user-images.githubusercontent.com/59302789/71612560-412a5100-2bc7-11ea-9c65-947dac3e4a58.png)(https://www.youtube.com/watch?v=6A5EpqqDOdk)   
+![Image](https://user-images.githubusercontent.com/59302789/71612560-412a5100-2bc7-11ea-9c65-947dac3e4a58.png)(https://www.youtube.com/watch?v=6A5EpqqDOdk)     
 
 **Only Image (markdown code)   
-<p> &nbsp; </p>   
+<p> &nbsp; </p>    
 
-![Presentation](https://user-images.githubusercontent.com/59302789/71612560-412a5100-2bc7-11ea-9c65-947dac3e4a58.png)    
+![Presentation](https://user-images.githubusercontent.com/59302789/71612560-412a5100-2bc7-11ea-9c65-947dac3e4a58.png)     
 
 
-If you have to insert code in your document you have tree choiches:
+If you have to insert code in your document you have tree choiches:   
 
  1. inline code like this: `*Hello* **world!**"`
  2. fenced code blocks (you may use ` ``` ` or `~~~` 
