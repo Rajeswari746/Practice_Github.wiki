@@ -2,7 +2,7 @@
  **Video with image of html code**   
 <p> <a href="https://www.youtube.com/watch?v=6A5EpqqDOdk" target="_blank"><img src="https://user-images.githubusercontent.com/59302789/71612560-412a5100-2bc7-11ea-9c65-947dac3e4a58.png" alt="IMAGE ALT TEXT HERE" width="270" height="100" border="10" /></a>  </p>    
 
-<p> <a href="https://www.youtube.com/watch?v=6A5EpqqDOdk" target="_blank"><img src="https://user-images.githubusercontent.com/59302789/71653049-61d1e280-2d50-11ea-97f1-c55c1011adee.png" alt="Intel CLP Image" width="240" height="170" /> </a> </p>.  
+<p> <a href="https://www.youtube.com/watch?v=6A5EpqqDOdk" target="_blank"><img src="https://user-images.githubusercontent.com/59302789/71653049-61d1e280-2d50-11ea-97f1-c55c1011adee.png" alt="Intel CLP Image" width="240" height="170" /> </a> </p>  
 
 **Video with image of Markdown code**    
 
