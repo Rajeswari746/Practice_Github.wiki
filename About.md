@@ -56,17 +56,17 @@ You can include other inline Markdown within each table cell (such as links, bol
 </table>  
 <h3> Table of Monthly savings</h3>  
 <table>
-  <tr style="text-align:center;">
+  <tr>
     <th>Month</th>
     <th>Savings</th>
     <th>Savings for holiday!</th>
   </tr>
-  <tr style="text-align:center;">
+  <tr>
     <td>January</td>
     <td>$100</td>
     <td rowspan="2">$50</td>
   </tr>
-  <tr style="text-align:center;">
+  <tr>
     <td>February</td>
     <td>$80</td>
   </tr>
