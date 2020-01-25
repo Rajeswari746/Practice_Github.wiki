@@ -12,4 +12,4 @@ If you want to embed images, this is how you do it:
 <p align="center"> Banner Image </p>   
 
 <p align="center"><img src="https://user-images.githubusercontent.com/59302789/73118569-e1cc2080-3f7b-11ea-9e70-d791772f1393.jpg" alt="Small_Chic" title="Small Chic" width="450" height="auto"></p>  
-
+<p align="center"> Small Chic </p>  
