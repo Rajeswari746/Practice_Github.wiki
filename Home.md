@@ -10,5 +10,6 @@ If you want to embed images, this is how you do it:
 
 <p align="center"><img src="https://user-images.githubusercontent.com/59302789/73116526-a4f13100-3f5d-11ea-9cd2-afce86af5db8.jpg" alt="Banner" title="Banner Image" width="450" height="auto"></p>    
 <p align="center"> Banner Image </p>    
-![Image Chick](https://user-images.githubusercontent.com/59302789/73118528-623e5180-3f7b-11ea-9f73-df6ef6701d86.jpg" Small Chic")     
-<p align="center"><img src="https://user-images.githubusercontent.com/59302789/73118528-623e5180-3f7b-11ea-9f73-df6ef6701d86.jpg" alt="Banner" title="Banner Image" width="450" height="auto"></p>    
+![Image Chick](https://user-images.githubusercontent.com/59302789/73118569-e1cc2080-3f7b-11ea-9e70-d791772f1393.jpg" Small Chic")     
+<p align="center"><img src="https://user-images.githubusercontent.com/59302789/73118569-e1cc2080-3f7b-11ea-9e70-d791772f1393.jpg" alt="Banner" title="Banner Image" width="450" height="auto"></p>  
+
