@@ -81,6 +81,8 @@ You can include other inline Markdown within each table cell (such as links, bol
   </tr>
 </table>  
 
+<h3> End of Tables</h3>
+
 <p>&nbsp;</p>    
 
 ![Computers](https://user-images.githubusercontent.com/59302789/71541451-29f92280-297f-11ea-8087-c48f3ec2e6f8.jpg)   
