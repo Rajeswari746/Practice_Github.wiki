@@ -64,7 +64,7 @@ You can include other inline Markdown within each table cell (such as links, bol
   <tr>
     <td>January</td>
     <td>$100</td>
-    <td rowspan="2">$50</td>
+    <td rowspan="3">$50</td>
   </tr>
   <tr>
     <td>February</td>
@@ -73,6 +73,12 @@ You can include other inline Markdown within each table cell (such as links, bol
   <tr>
     <td>March</td>
     <td>$100</td>
+  </tr>
+  <tr>  
+    <td>April</td>
+    <td>$150</td>
+    <td>$200</td>
+  </tr>
 </table>  
 
 <p>&nbsp;</p>    
