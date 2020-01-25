@@ -50,7 +50,7 @@ You can include other inline Markdown within each table cell (such as links, bol
 		<td>6</td>
 		<td>Jhansi</td>
 		<td>6000</td>
-		<td>1000</td>
+		<td rowspan="2">1000</td>
 	</tr>
 </table>  
 
