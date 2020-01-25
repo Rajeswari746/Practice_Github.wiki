@@ -50,8 +50,25 @@ You can include other inline Markdown within each table cell (such as links, bol
 		<td>6</td>
 		<td>Jhansi</td>
 		<td>6000</td>
-		<td colspan="2">1000</td>
+		<td>1000</td>
 	</tr>
+</table>  
+
+<table>
+  <tr>
+    <th>Month</th>
+    <th>Savings</th>
+    <th>Savings for holiday!</th>
+  </tr>
+  <tr>
+    <td>January</td>
+    <td>$100</td>
+    <td rowspan="2">$50</td>
+  </tr>
+  <tr>
+    <td>February</td>
+    <td>$80</td>
+  </tr>
 </table>  
 
 <p style="color:red;">This text is Red </p>   
