@@ -27,7 +27,7 @@ You can include other inline Markdown within each table cell (such as links, bol
 | Name | Description |   
 | :-------------: | :-----------: |        
 | Help | ~~Display the~~ help window.|     
-| Close | _Closes_ a window |      
+| Close | _Closes_ a window |       
 
 <p>&nbsp;</p>  
        
