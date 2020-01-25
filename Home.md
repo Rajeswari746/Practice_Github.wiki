@@ -10,4 +10,4 @@ If you want to embed images, this is how you do it:
 
 ![Image of Banner](https://user-images.githubusercontent.com/59302789/73116526-a4f13100-3f5d-11ea-9cd2-afce86af5db8.jpg)  
 
-<p><img src="https://user-images.githubusercontent.com/59302789/73116526-a4f13100-3f5d-11ea-9cd2-afce86af5db8.jpg" alt="Banner" title="Banner Image" width="550"></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/59302789/73116526-a4f13100-3f5d-11ea-9cd2-afce86af5db8.jpg" alt="Banner" title="Banner Image" width="400"></p>
