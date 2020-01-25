@@ -55,7 +55,7 @@ You can include other inline Markdown within each table cell (such as links, bol
 	</tr>
 </table>  
 <h3> Table of Monthly savings</h3>  
-<table style="align:center;">
+<table style="text-align:center;">
   <tr>
     <th>Month</th>
     <th>Savings</th>
