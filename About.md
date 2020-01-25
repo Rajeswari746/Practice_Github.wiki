@@ -70,6 +70,9 @@ You can include other inline Markdown within each table cell (such as links, bol
     <td>February</td>
     <td>$80</td>
   </tr>
+  <tr>
+    <td>March</td>
+    <td>$100</td>
 </table>  
 
 <p>&nbsp;</p>    
