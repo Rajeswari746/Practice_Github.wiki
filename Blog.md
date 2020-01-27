@@ -1,4 +1,5 @@
-# This is side bar block  
+# This is Our Blog   
+**_This is Ordered List_**    
 * Item 1A  
         Indented block that applies to Item 1A  
     * Item 2A  
@@ -16,16 +17,16 @@ By default, columns are left aligned. You can specify the alignment of any colum
 | col 2 is      | centered        | $12 |
 | zebra stripes | are neat        | $1 |
 
-**This is Table**      
 <p align="center"><img src="https://user-images.githubusercontent.com/59302789/73149408-3344ee80-40e7-11ea-8ace-aa5fbcfac81f.png" alt="Windows" width="360" height="200"/> </p>      
 
 <p align="center"><img src="https://user-images.githubusercontent.com/59302789/71541451-29f92280-297f-11ea-8087-c48f3ec2e6f8.jpg" alt="Computers" title="Windows" width="360" height="200" /></p>     
 
-<table>
+**_Table of Expenses_**   
+<table align="center">
   <tr>
-     <td> NAME </td>
-     <td> MONTH </td>
-     <td> EXPENSES </td>
+     <th> NAME </th>
+     <th> MONTH </th>
+     <th> EXPENSES </th>
   </tr>
   <tr>
      <td> Raji </td>
@@ -37,10 +38,10 @@ By default, columns are left aligned. You can specify the alignment of any colum
      <td> June </td>
      <td> 2000 </td>
   </tr>
-  <tr row-span="3">
+  <tr>
      <td> Jhansi </td>
      <td> July </td>
-     <td> 3000 </td>
+     <td rowspan="3"> 3000 </td>
   </tr>
   <tr>
      <td> Krishna </td>
