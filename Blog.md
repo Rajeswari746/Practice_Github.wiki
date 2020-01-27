@@ -43,7 +43,7 @@ By default, columns are left aligned. You can specify the alignment of any colum
      <td> July </td>
      <td rowspan="3"> 3000 </td>
   </tr>
-  <tr>
+  <tr align="center">
      <td> Krishna </td>
      <td> August </td>
   </tr>
