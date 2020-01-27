@@ -37,10 +37,10 @@ By default, columns are left aligned. You can specify the alignment of any colum
      <td> June </td>
      <td> 2000 </td>
   </tr>
-  <tr>
+  <tr row-span="3">
      <td> Jhansi </td>
      <td> July </td>
-     <td row-span:"3"> 3000 </td>
+     <td> 3000 </td>
   </tr>
   <tr>
      <td> Krishna </td>
