@@ -60,16 +60,16 @@ By default, columns are left aligned. You can specify the alignment of any colum
    <th> Table 2</th>
 </tr>
 <tr>
-   <td>
+  <td>
   |Table 1|Middle|Table 2|
   |--|--|--|
   |a|not b|and c|
-   </td>
-   <td>
+  </td>
+ <td>
   |b|1|2|3| 
   |--|--|--|--|
   |a|s|d|f|
-   </td>
+ </td>
 </tr>
 </table>
 
