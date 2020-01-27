@@ -22,23 +22,23 @@ By default, columns are left aligned. You can specify the alignment of any colum
 <p align="center"><img src="https://user-images.githubusercontent.com/59302789/71541451-29f92280-297f-11ea-8087-c48f3ec2e6f8.jpg" alt="Computers" title="Windows" width="360" height="200" /></p>     
 
 **_Table of Expenses_**   
-<table align="center">
-  <tr>
+<table>
+  <tr align="center">
      <th> NAME </th>
      <th> MONTH </th>
      <th> EXPENSES </th>
   </tr>
-  <tr>
+  <tr align="center">
      <td> Raji </td>
      <td> May </td>
      <td> 1000 </td>
   </tr>
-  <tr>
+  <tr align="center">
      <td> Manasa </td>
      <td> June </td>
      <td> 2000 </td>
   </tr>
-  <tr>
+  <tr align="center">
      <td> Jhansi </td>
      <td> July </td>
      <td rowspan="3"> 3000 </td>
@@ -47,7 +47,7 @@ By default, columns are left aligned. You can specify the alignment of any colum
      <td> Krishna </td>
      <td> August </td>
   </tr>
-  <tr>
+  <tr align="center">
      <td> Ravi </td>
      <td> September </td>
   </tr>
