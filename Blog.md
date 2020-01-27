@@ -40,17 +40,15 @@ By default, columns are left aligned. You can specify the alignment of any colum
   <tr>
      <td> Jhansi </td>
      <td> July </td>
-     <td> 3000 </td>
+     <td row-span="3"> 3000 </td>
   </tr>
   <tr>
      <td> Krishna </td>
      <td> August </td>
-     <td> 4000 </td>
   </tr>
   <tr>
      <td> Ravi </td>
      <td> September </td>
-     <td> 5000 </td>
   </tr>
 </table>
 
