@@ -22,7 +22,6 @@ By default, columns are left aligned. You can specify the alignment of any colum
 <p align="center"><img src="https://user-images.githubusercontent.com/59302789/71541451-29f92280-297f-11ea-8087-c48f3ec2e6f8.jpg" alt="Computers" title="Windows" width="360" height="200" /></p>     
 
 **_Table of Expenses_**   
-  <p style="float:right;">
 <table>
    <tr align="center">
      <th> NAME </th>
@@ -53,7 +52,33 @@ By default, columns are left aligned. You can specify the alignment of any colum
      <td> September </td>
   </tr>
 </table>
-</p>
+
+**_Side by side Tables_**
+<table>
+<tr>
+   <th> Table 1</th>
+   <th> Table 2</th>
+</tr>
+<tr>
+   <td>
+  |Table 1| Middle | Table 2|
+|--|--|--|
+|a| not b|and c |
+
+</td><td>
+
+|b|1|2|3| 
+|--|--|--|--|
+|a|s|d|f|
+   </td>
+</tr>
+</table>
+
+
+   
+  
+  
+
 
   
      
