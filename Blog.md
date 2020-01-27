@@ -17,7 +17,7 @@ By default, columns are left aligned. You can specify the alignment of any colum
 | zebra stripes | are neat        | $1 |
 
 **This is Table**    
-![Windows_10](https://user-images.githubusercontent.com/59302789/73149408-3344ee80-40e7-11ea-8ace-aa5fbcfac81f.png)   
+![ Image of Windows_10](https://user-images.githubusercontent.com/59302789/73149408-3344ee80-40e7-11ea-8ace-aa5fbcfac81f.png)   
 
-![Foundation](https://user-images.githubusercontent.com/59302789/71540336-134acf80-296f-11ea-8b21-177895e98150.png)     
+<p align="center"><img src="https://user-images.githubusercontent.com/59302789/71541451-29f92280-297f-11ea-8087-c48f3ec2e6f8.jpg" alt="Computers" title="Software" width="100" height="50" /></p>    
 
