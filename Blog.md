@@ -16,5 +16,4 @@ By default, columns are left aligned. You can specify the alignment of any colum
 | col 2 is      | centered        | $12 |
 | zebra stripes | are neat        | $1 |
 
-
-# This is Table  
+** This is Table  
