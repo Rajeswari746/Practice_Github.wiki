@@ -24,21 +24,7 @@ By default, columns are left aligned. You can specify the alignment of any colum
 **_Table of Expenses_**   
  
 <table>
-    [  
-        co1,
-        {
-          text: "right value",
-          alignment: "right"
-        },
-        {
-          text: "right value",
-          alignment: "right"
-        },
-        {
-          text: "right value",
-          alignment: "right"
-        }
-      ]
+    <p align="center"></p>
   <tr align="center">
      <th> NAME </th>
      <th> MONTH </th>
