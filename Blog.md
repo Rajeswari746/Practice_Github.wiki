@@ -25,7 +25,37 @@ By default, columns are left aligned. You can specify the alignment of any colum
 
 <table>
   <tr>
-     <td> S.NO </td>
      <td> NAME </td>
+     <td> MONTH </td>
+     <td> EXPENSES </td>
+  </tr>
+  <tr>
+     <td> Raji </td>
+     <td> May </td>
+     <td> 1000 </td>
+  </tr>
+  <tr>
+     <td> Manasa </td>
+     <td> June </td>
+     <td> 2000 </td>
+  </tr>
+  <tr>
+     <td> Jhansi </td>
+     <td> July </td>
+     <td> 3000 </td>
+  </tr>
+  <tr>
+     <td> Krishna </td>
+     <td> August </td>
+     <td> 4000 </td>
+  </tr>
+  <tr>
+     <td> Ravi </td>
+     <td> September </td>
+     <td> 5000 </td>
+  </tr>
+</table>
+
+  
      
 
