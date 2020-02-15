@@ -1,3 +1,4 @@
-# Sample 1
- * Sample 2
- * Sample 3
+## Menu
+ * Home
+ * About
+ * Contact
