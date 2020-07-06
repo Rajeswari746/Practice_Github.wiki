@@ -4,9 +4,9 @@
 
 **Table of content**  
 * <a href="https://wiki.trenz-electronic.de/display/PD/Arrow+USB+Programmer#ArrowUSBProgrammer-Tableofcontent">Table of content </a>   
-* Important Note  
-* Download Setup Files
-* JTAG Frequency  
+* <a href="https://wiki.trenz-electronic.de/display/PD/Arrow+USB+Programmer#ArrowUSBProgrammer-ImportantNote">Important Note </a>  
+* <a href="https://wiki.trenz-electronic.de/display/PD/Arrow+USB+Programmer#ArrowUSBProgrammer-DownloadSetupFiles">Download Setup Files </a>
+* <a href="https://wiki.trenz-electronic.de/display/PD/Arrow+USB+Programmer#ArrowUSBProgrammer-JTAGFrequency">JTAG Frequency  </a>
 * Installing Instruction of the newest version  
      * Windows
      * Linux  
