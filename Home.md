@@ -34,11 +34,11 @@ Default JTAG Speed with driver Version 2.4 is 20 MHz.
 
 Change on Linux:
 
-* Change via <a href="http://www.google.com">Quartus Tools</a> or ".arrow_usb_blaster.conf" file, see install instructions    
+* Change via <a href="https://www.intel.com/content/www/us/en/programmable/support/support-resources/knowledge-base/solutions/rd06242013_922.html">.arrow_usb_blaster.conf" file, see install instructions    
 
 Change on Windows    
 
-* Change via <a href="http://www.google.com">Quartus Tools</a> or change registry:  
+* Change via <a href="https://www.intel.com/content/www/us/en/programmable/support/support-resources/knowledge-base/solutions/rd06242013_922.html">Quartus Tools</a> or change registry:  
    * Open Registry Editor on section: HKEY_LOCAL_MACHINE\SOFTWARE\   
    * Browse to Altera Corporation\JTAGServer\Hardware_Arrow_USB_Blaster   
    * Change value from TckFrequency    
