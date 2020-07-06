@@ -2,7 +2,8 @@
   One time installation of Quartus support libraries is needed. There are no custom USB drivers needed, WHQL certified Drivers from FTDI Chip are used.
 
 
-**Table of content**    
+**Table of content**  
+* <a href="https://wiki.trenz-electronic.de/display/PD/Arrow+USB+Programmer#ArrowUSBProgrammer-Tableofcontent">Table of content </a>   
 * Important Note  
 * Download Setup Files
 * JTAG Frequency  
