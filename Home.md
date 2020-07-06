@@ -28,7 +28,7 @@ See also driver revision change history: <a href="http://www.google.com/search?q
 
 Default JTAG Speed with driver Version 2.4 is 20 MHz.  
 | USB controller  | Maximum Frequency  | Other valid frequencies |
-| :------------ |:---------------:| -----:|
+| :------------ |:---------------|:-----|
 | FT2232D      | 6 MHz | 3 MHz, 2 MHz, 1.5 MHz, 1.2 MHz … 92 Hz|
 | FT2232H      | 20 MHz         |15 MHz, 10 MHz, 7.5 MHz, 6 MHz … 460 Hz|
 
