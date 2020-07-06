@@ -16,7 +16,7 @@ Modules produced after June 2020 are no longer compatible with the older drivers
 
 Please install driver version 2.4 or newer
 
-[See also driver revision change history]: <p><a href="http://www.google.com/search?q=commonmark&amp;hl=en">Revisionchangehistory</a></p>  
+See also driver revision change history: <a href="http://www.google.com/search?q=commonmark&amp;hl=en">Revisionchangehistory</a>    
 **Markdown also supports reference style links.**   
 [link1]: http://test1.com/ "Cool!"    
 [link2]: http://test2.com/ "Alright!"  
