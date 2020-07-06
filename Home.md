@@ -11,7 +11,8 @@
      * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#Windows"> Windows </a>
      * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#Linux">Linux </a>    
 * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#Revision change history"> Revision change history </a>   
-* https://github.com/Rajeswari746/Practice_Github/wiki/Home/#Revision change history     
+
+* #Revision change history       
 
 **Important Note**    
 
