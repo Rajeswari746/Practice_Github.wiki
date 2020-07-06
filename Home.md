@@ -12,7 +12,7 @@
      * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#Linux">Linux </a>    
 * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#Revision change history"> Revision change history </a>   
 
-* [Revision change history](#revision_change_history)   
+* [Revision change history](#revision-change-history)    
 
 **Important Note**    
 
