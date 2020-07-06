@@ -3,7 +3,6 @@
 
 
 **Table of content**    
-* Table of content 
 * Important Note  
 * Download Setup Files
 * JTAG Frequency  
