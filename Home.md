@@ -44,65 +44,12 @@ Change on Windows
 
 * See also PDF included in "C:\Program Files\Arrow\Arrow USB Blaster" installation    
 
+**Installing Instruction of the newest version**  
 
-<p align="center"><img src="https://user-images.githubusercontent.com/59302789/73149408-3344ee80-40e7-11ea-8ace-aa5fbcfac81f.png" alt="Windows" width="360" height="200"/> </p>      
+**Windows**  
+ 1.Install Quartus Software  
+ 2.Download the appropriate version of Arrow USB Programmer2   
+ 3.Run Install to install the Arrow USB Programmer.The setup executable installs the programmer DLL and adds some keys to the registry of the PC.   
+ 4.After connecting  Arrow USB Programmer2 to the PC, two unknown devices might appear in the “Other devices” section of device manager of the PC.   
 
-<p align="center"><img src="https://user-images.githubusercontent.com/59302789/71541451-29f92280-297f-11ea-8087-c48f3ec2e6f8.jpg" alt="Computers" title="Windows" width="360" height="200" /></p>     
-
-**_Table of Expenses_**   
-<table>
-   <tr align="center">
-     <th> NAME </th>
-     <th> MONTH </th>
-     <th> EXPENSES </th>
-  </tr>
-  <tr align="center">
-     <td> Raji </td>
-     <td> May </td>
-     <td> 1000 </td>
-  </tr>
-  <tr align="center">
-     <td> Manasa </td>
-     <td> June </td>
-     <td> 2000 </td>
-  </tr>
-  <tr align="center">
-     <td> Jhansi </td>
-     <td> July </td>
-     <td rowspan="3"> 3000 </td>
-  </tr>
-  <tr align="center">
-     <td> Krishna </td>
-     <td> August </td>
-  </tr>
-  <tr align="center">
-     <td> Ravi </td>
-     <td> September </td>
-  </tr>
-</table>
-
-**_Side by side Tables_**
-<table>
-<tr>
-   <th> Table 1</th>
-   <th> Table 2</th>
-</tr>
-<tr><td>
-  |Table 1|Middle|Table 2|
-  |--|--|--|
-  |a|not b|and c|
-  </td><td>
-  |b|1|2|3| 
-  |--|--|--|--|
-  |a|s|d|f|
- </td>
-</tr>
-</table>
-
-  
-  
-
-
-  
-     
-
+ 5.Windows usually automatically finds the appropriate drivers for these devices. After some time, the “Other devices” section should be empty. Instead, two USB Serial Converters should be listed in the section “USB Serial Bus controllers”. Furthermore, a USB Serial Port should be listed in the “Ports (COM & LPT)” section.   
