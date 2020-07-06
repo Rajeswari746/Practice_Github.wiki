@@ -7,7 +7,7 @@
 * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#Important Note">Important Note </a>  
 * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/_edit/#Download Setup Files">Download Setup Files </a>  
 * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#JTAG Frequency">JTAG Frequency </a>     
-* <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#InstallingInstruction of the newest version"> Installing Instruction of the newest version </a> 
+* <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home#InstallingInstruction of the newest version"> Installing Instruction of the newest version </a> 
      * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#Windows"> Windows </a>
      * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#Linux">Linux </a>    
 * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#Revision change history"> Revision change history </a>   
