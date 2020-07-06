@@ -1,5 +1,8 @@
-# Arrow USB Programmer     
-**_This is Unordered List_**    
+# Arrow USB Programmer   
+  One time installation of Quartus support libraries is needed. There are no custom USB drivers needed, WHQL certified Drivers from FTDI Chip are used.
+
+
+**Table of content**    
 * Item 1A  
         Indented block that applies to Item 1A  
     * Item 2A  
