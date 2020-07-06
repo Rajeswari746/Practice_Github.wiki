@@ -2,16 +2,14 @@
   One time installation of Quartus support libraries is needed. There are no custom USB drivers needed, WHQL certified Drivers from FTDI Chip are used.
 
 
-**Table of content**  
-* <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#Table of content">Table of content </a>   
-* <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#Important Note">Important Note </a>  
-* <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/_edit/#Download Setup Files">Download Setup Files </a>  
-* <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#JTAG Frequency">JTAG Frequency </a>     
-* <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home#InstallingInstruction of the newest version"> Installing Instruction of the newest version </a> 
-     * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#Windows"> Windows </a>
-     * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#Linux">Linux </a>    
-* <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#Revision change history"> Revision change history </a>   
-
+# Table of content    
+* [Table of content](#table-of-content)   
+* [Important Note](important-note)    
+* [Download Setup Files ](download-setup-files )   
+* [JTAG Frequency](JTAG-frequency)       
+* [Installing Instruction of the newest version](#installing-instruction-of-the-newest-version) 
+     * [Windows](windows)  
+     * [Linux](linux)      
 * [Revision change history](#revision-change-history)    
 
 **Important Note**    
