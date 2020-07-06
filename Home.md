@@ -8,8 +8,8 @@
 * Download Setup Files
 * JTAG Frequency  
 * Installing Instruction of the newest version  
-        Windows
-        Linux  
+     Windows
+     Linux  
     
 * Revision change history      
 
