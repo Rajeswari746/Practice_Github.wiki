@@ -1,15 +1,80 @@
-# Welcome to the Practice_GitHub wiki!  
-  ## My first GitHub page  
-It's very easy to make some words **bold** and other words *italic* with Markdown.   
-You can even [link to Google!](http://google.com)   
-If you want to embed images, this is how you do it:  
+# Arrow USB Programmer     
+**_This is Unordered List_**    
+* Item 1A  
+        Indented block that applies to Item 1A  
+    * Item 2A  
+    * Item 2B  
+            Indented code block  
+            that applies to Item 2B  
+    * Item 2C  
+* Item 1B    
 
-![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png "Big Cute")    
- 
-<p><img src="https://octodex.github.com/images/yaktocat.png" alt="cute1" title="A cute1" width="120"> <span> <img src="https://octodex.github.com/images/yaktocat.png" alt="cute2" title="A cute2" width="120" align="right"> </span> </p>   
+By default, columns are left aligned. You can specify the alignment of any column by adding colons into each column of the header row separator, on the left (for left alignment), right (for right alignment), or both sides (for center alignmnent).
 
-<p align="center"><img src="https://user-images.githubusercontent.com/59302789/73116526-a4f13100-3f5d-11ea-9cd2-afce86af5db8.jpg" alt="Banner" title="Banner Image" width="450" height="auto"></p>    
-<p align="center"> Sample Image </p>   
+| Left-Aligned  | Center Aligned  | Right Aligned |
+| :------------ |:---------------:| -----:|
+| col 3 is      | some wordy text | $1600 |
+| col 2 is      | centered        | $12 |
+| zebra stripes | are neat        | $1 |
 
-<p align="center"><img src="https://user-images.githubusercontent.com/59302789/73118569-e1cc2080-3f7b-11ea-9e70-d791772f1393.jpg" alt="Small_Chic" title="Small Chic" width="450" height="auto"></p>  
-<p align="center"> Small Chic </p>  
+<p align="center"><img src="https://user-images.githubusercontent.com/59302789/73149408-3344ee80-40e7-11ea-8ace-aa5fbcfac81f.png" alt="Windows" width="360" height="200"/> </p>      
+
+<p align="center"><img src="https://user-images.githubusercontent.com/59302789/71541451-29f92280-297f-11ea-8087-c48f3ec2e6f8.jpg" alt="Computers" title="Windows" width="360" height="200" /></p>     
+
+**_Table of Expenses_**   
+<table>
+   <tr align="center">
+     <th> NAME </th>
+     <th> MONTH </th>
+     <th> EXPENSES </th>
+  </tr>
+  <tr align="center">
+     <td> Raji </td>
+     <td> May </td>
+     <td> 1000 </td>
+  </tr>
+  <tr align="center">
+     <td> Manasa </td>
+     <td> June </td>
+     <td> 2000 </td>
+  </tr>
+  <tr align="center">
+     <td> Jhansi </td>
+     <td> July </td>
+     <td rowspan="3"> 3000 </td>
+  </tr>
+  <tr align="center">
+     <td> Krishna </td>
+     <td> August </td>
+  </tr>
+  <tr align="center">
+     <td> Ravi </td>
+     <td> September </td>
+  </tr>
+</table>
+
+**_Side by side Tables_**
+<table>
+<tr>
+   <th> Table 1</th>
+   <th> Table 2</th>
+</tr>
+<tr><td>
+  |Table 1|Middle|Table 2|
+  |--|--|--|
+  |a|not b|and c|
+  </td><td>
+  |b|1|2|3| 
+  |--|--|--|--|
+  |a|s|d|f|
+ </td>
+</tr>
+</table>
+
+  
+  
+
+
+  
+     
+
