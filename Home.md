@@ -4,12 +4,12 @@
 
 # Table of content    
 * [Table of content](#table-of-content)    
-* [Important Note](important-note)      
-* [Download Setup Files ](download-setup-files )    
-* [JTAG Frequency](JTAG-frequency)        
+* [Important Note](#important-note)      
+* [Download Setup Files ](#download-setup-files )    
+* [JTAG Frequency](#JTAG-frequency)        
 * [Installing Instruction of the newest version](#installing-instruction-of-the-newest-version)    
-     * [Windows](windows)    
-     * [Linux](linux)       
+     * [Windows](#windows)    
+     * [Linux](#linux)       
 * [Revision change history](#revision-change-history)       
 
 # Important Note       
