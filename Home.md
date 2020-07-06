@@ -45,7 +45,7 @@ Change on Windows
 
 * See also PDF included in "C:\Program Files\Arrow\Arrow USB Blaster" installation    
 
-**Installing Instruction of the newest version**  
+# Installing Instruction of the newest version    
 
 # Windows         
    1. Install Quartus Software  
