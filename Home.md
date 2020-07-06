@@ -3,16 +3,16 @@
 
 
 # Table of content    
-* [Table of content](#table-of-content)   
-* [Important Note](important-note)    
-* [Download Setup Files ](download-setup-files )   
-* [JTAG Frequency](JTAG-frequency)       
-* [Installing Instruction of the newest version](#installing-instruction-of-the-newest-version) 
-     * [Windows](windows)  
-     * [Linux](linux)      
-* [Revision change history](#revision-change-history)    
+* [Table of content](#table-of-content)    
+* [Important Note](important-note)      
+* [Download Setup Files ](download-setup-files )    
+* [JTAG Frequency](JTAG-frequency)        
+* [Installing Instruction of the newest version](#installing-instruction-of-the-newest-version)    
+     * [Windows](windows)    
+     * [Linux](linux)       
+* [Revision change history](#revision-change-history)       
 
-**Important Note**    
+# Important Note       
 
 Modules produced after June 2020 are no longer compatible with the older drivers.
 
@@ -21,10 +21,10 @@ Please install driver version **2.4 or newer**
 See also driver revision change history: <a href="https://wiki.trenz-electronic.de/display/PD/Arrow+USB+Programmer#ArrowUSBProgrammer-Revisionchangehistory">Revisionchangehistory </a>    
  
 
-**Download Setup Files**    
+# Download Setup Files      
 * <a href="https://shop.trenz-electronic.de/Download/?path=Trenz_Electronic/Software/Drivers/Arrow_USB_Programmer">Arrow USB Programmer Setup Libraries </a>     
 
-**JTAG Frequency**
+# JTAG Frequency  
 
 Default JTAG Speed with driver Version 2.4 is 20 MHz.  
 | USB controller  | Maximum Frequency  | Other valid frequencies |
@@ -47,7 +47,7 @@ Change on Windows
 
 **Installing Instruction of the newest version**  
 
-__Windows__        
+# Windows         
    1. Install Quartus Software  
    2. Download the appropriate version of Arrow USB Programmer2   
    3. Run Install to install the Arrow USB Programmer.The setup executable installs the programmer DLL and adds some keys to the registry of the PC.   
@@ -66,7 +66,7 @@ Known issues:
 
 For problems on Windows, please check Troubleshooting Guide and use Diagnostic program, available on <a href="http://www.google.com">Arrow_USB_Programmer Setup Libraries Download Area. </a>   
 
-__Linux__  
+# Linux    
 Be sure you have the right permissions for doing as follows.   
 
    1. Copy the file <a href="https://www.intel.com/content/www/us/en/programmable/support/support-resources/knowledge-base/solutions/rd06242013_922.html"> libjtag_hw_arrow.so </a> to the directory linux64 of thw Quartus installation directory e.g. /usr/local/intelFPGA_lite/19.1/quartus/linux64 .   
