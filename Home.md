@@ -86,7 +86,7 @@ The programmer shared library uses the FTDI library libftd2xx version 1.4.8 whic
 
 The programmer shared library for Linux has been developed and tested under Ubuntu 16.04 LTS. However it should also work with other Linux distributions.     
 
-Known issues:    
+<u>Known issues: </u>    
 
   * During the enumeration process, the FTDI USB controller performs a reset. Depending on the hardware used, this might remove the power from the FPGA and therefore might erase the contents of the FPGA.      
 
