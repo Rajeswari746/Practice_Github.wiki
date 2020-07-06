@@ -46,7 +46,7 @@ Change on Windows
 
 **Installing Instruction of the newest version**  
 
-***Windows***    
+** Windows **    
    1. Install Quartus Software  
    2. Download the appropriate version of Arrow USB Programmer2   
    3. Run Install to install the Arrow USB Programmer.The setup executable installs the programmer DLL and adds some keys to the registry of the PC.   
