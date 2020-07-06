@@ -3,14 +3,15 @@
 
 
 **Table of content**    
-* Item 1A  
-        Indented block that applies to Item 1A  
-    * Item 2A  
-    * Item 2B  
-            Indented code block  
-            that applies to Item 2B  
-    * Item 2C  
-* Item 1B    
+* Table of content 
+* Important Note  
+* Download Setup Files
+* JTAG Frequency  
+* Installing Instruction of the newest version  
+        Windows
+        Linux  
+    
+* Revision change history      
 
 By default, columns are left aligned. You can specify the alignment of any column by adding colons into each column of the header row separator, on the left (for left alignment), right (for right alignment), or both sides (for center alignmnent).
 
