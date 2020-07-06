@@ -92,7 +92,7 @@ Known issues:
 
   * During the enumeration process, the FTDI USB controller performs a reset. Depending on the hardware used, this might remove the power from the FPGA and therefore might erase the contents of the FPGA.      
 
-__Revision change history__    
+# Revision change history      
  * 2.3 to 2.4     
    * Bug fix. Adding or removing programmer hardware after JTAG server (re-)start could lead to a mix-up of ports. Furthermore, devices not longer connected could still be displayed in Quartus programmer.   
    * The port name in Quartus programmer is not USBx anymore but the FTDI USB Serial Number, e.g. AR1G48Z5 or 498069.   
