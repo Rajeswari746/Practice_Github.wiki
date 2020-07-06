@@ -37,11 +37,12 @@ Change on Linux:
 
 Change on Windows    
 
-*Change via Quartus Tools or change registry:  
- Open Registry Editor on section: HKEY_LOCAL_MACHINE\SOFTWARE\   
- Browse to Altera Corporation\JTAGServer\Hardware_Arrow_USB_Blaster   
- Change value from TckFrequency   
-*See also PDF included in "C:\Program Files\Arrow\Arrow USB Blaster" installation   
+* Change via Quartus Tools or change registry:  
+  Open Registry Editor on section: HKEY_LOCAL_MACHINE\SOFTWARE\   
+  Browse to Altera Corporation\JTAGServer\Hardware_Arrow_USB_Blaster   
+  Change value from TckFrequency   
+
+* See also PDF included in "C:\Program Files\Arrow\Arrow USB Blaster" installation    
 
 
 <p align="center"><img src="https://user-images.githubusercontent.com/59302789/73149408-3344ee80-40e7-11ea-8ace-aa5fbcfac81f.png" alt="Windows" width="360" height="200"/> </p>      
