@@ -16,9 +16,9 @@
 
 Modules produced after June 2020 are no longer compatible with the older drivers.
 
-Please install driver version 2.4 or newer
+Please install driver version **2.4 or newer**
 
-See also driver revision change history: <a href="http://www.google.com/search?q=commonmark&amp;hl=en">Revisionchangehistory</a>    
+See also driver revision change history: <a href="https://wiki.trenz-electronic.de/display/PD/Arrow+USB+Programmer#ArrowUSBProgrammer-Revisionchangehistory">Revisionchangehistory </a>    
  
 
 **Download Setup Files**    
