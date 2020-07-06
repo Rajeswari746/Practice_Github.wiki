@@ -69,7 +69,7 @@ For problems on Windows, please check Troubleshooting Guide and use Diagnostic p
 __Linux__  
 Be sure you have the right permissions for doing as follows.   
 
-   1. Copy the file libjtag_hw_arrow.so to the directory linux64 of thw Quartus installation directory e.g. /usr/local/intelFPGA_lite/19.1/quartus/linux64 .   
+   1. Copy the file <a href="https://www.intel.com/content/www/us/en/programmable/support/support-resources/knowledge-base/solutions/rd06242013_922.html"> libjtag_hw_arrow.so </a> to the directory linux64 of thw Quartus installation directory e.g. /usr/local/intelFPGA_lite/19.1/quartus/linux64 .   
   2. Make sure the Arrow USB Programmer is not linked to a virtual COM port.   
      a. Please check readme of the download for more detailed instructions  
 
