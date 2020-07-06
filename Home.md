@@ -22,7 +22,7 @@ See also driver revision change history: <a href="https://wiki.trenz-electronic.
  
 
 **Download Setup Files**    
-* Arrow USB Programmer Setup Libraries     
+* <a href="https://shop.trenz-electronic.de/Download/?path=Trenz_Electronic/Software/Drivers/Arrow_USB_Programmer"Arrow USB Programmer Setup Libraries </a>     
 
 **JTAG Frequency**
 
