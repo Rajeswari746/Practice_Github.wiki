@@ -8,9 +8,8 @@
 * Download Setup Files
 * JTAG Frequency  
 * Installing Instruction of the newest version  
-     Windows
-     Linux  
-    
+  Windows
+  Linux  
 * Revision change history      
 
 By default, columns are left aligned. You can specify the alignment of any column by adding colons into each column of the header row separator, on the left (for left alignment), right (for right alignment), or both sides (for center alignmnent).
