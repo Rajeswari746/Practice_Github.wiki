@@ -11,20 +11,21 @@
   Windows
   Linux  
 * Revision change history      
-**Important Note**  
+
+**Important Note**    
+
 Modules produced after June 2020 are no longer compatible with the older drivers.
 
 Please install driver version 2.4 or newer
 
 See also driver revision change history: <a href="http://www.google.com/search?q=commonmark&amp;hl=en">Revisionchangehistory</a>    
-**Markdown also supports reference style links.**   
-[link1]: http://test1.com/ "Cool!"    
-[link2]: http://test2.com/ "Alright!"  
+ 
 
-Download Setup Files
+**Download Setup Files**    
+* Arrow USB Programmer Setup Libraries   
+**JTAG Frequency**
 
-By default, columns are left aligned. You can specify the alignment of any column by adding colons into each column of the header row separator, on the left (for left alignment), right (for right alignment), or both sides (for center alignmnent).
-
+Default JTAG Speed with driver Version 2.4 is 20 MHz.  
 | Left-Aligned  | Center Aligned  | Right Aligned |
 | :------------ |:---------------:| -----:|
 | col 3 is      | some wordy text | $1600 |
