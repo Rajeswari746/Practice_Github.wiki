@@ -5,7 +5,7 @@
 **Table of content**  
 * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/#Table of content">Table of content </a>   
 * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/#Important Note">Important Note </a>  
-* <a href="https://github.com/Rajeswari746/Practice_Github/wiki/#Download Setup Files">Download Setup Files </a>
+* <a href="#Download Setup Files">Download Setup Files </a>
 * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/#JTAG Frequency">JTAG Frequency  </a>
 * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/#InstallingInstruction of the newest version"> Installing Instruction of the newest version  </a> 
      * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/#Windows"> Windows </a>
