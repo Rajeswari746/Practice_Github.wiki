@@ -6,8 +6,7 @@
 * <a href="#Table of content">Table of content </a>   
 * <a href="#Important Note">Important Note </a>  
 * <a href="#Download Setup Files">Download Setup Files </a>  
-* <a href="#JTAG Frequency">JTAG Frequency  </a>
-* [JTAG Frequency](#https://github.com/Rajeswari746/Practice_Github/wiki/JTAG Frequency)  
+* <a href="https://github.com/Rajeswari746/Practice_Github/wiki/Home/#JTAG Frequency">JTAG Frequency  </a>     
 * <a href="#InstallingInstruction of the newest version"> Installing Instruction of the newest version  </a> 
      * <a href="#Windows"> Windows </a>
      * <a href="#Linux">Linux </a>    
