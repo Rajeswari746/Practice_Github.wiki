@@ -4,7 +4,7 @@
 
 **Table of content**  
 * <a href="https://github.com/Rajeswari746/Practice_Github/wiki/#Table of content">Table of content </a>   
-* <a href="https://wiki.trenz-electronic.de/display/PD/Arrow+USB+Programmer#ArrowUSBProgrammer-ImportantNote">Important Note </a>  
+* <a href="https://github.com/Rajeswari746/Practice_Github/wiki/#Important Note">Important Note </a>  
 * <a href="https://wiki.trenz-electronic.de/display/PD/Arrow+USB+Programmer#ArrowUSBProgrammer-DownloadSetupFiles">Download Setup Files </a>
 * <a href="https://wiki.trenz-electronic.de/display/PD/Arrow+USB+Programmer#ArrowUSBProgrammer-JTAGFrequency">JTAG Frequency  </a>
 * <a href="https://wiki.trenz-electronic.de/display/PD/Arrow+USB+Programmer#ArrowUSBProgrammer-InstallingInstructionofthenewestversion"> Installing Instruction of the newest version  </a> 
