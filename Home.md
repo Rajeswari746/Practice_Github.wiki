@@ -63,5 +63,26 @@ Known issues:
  * In case Arrow USB Blaster is selectable on Quartus, but no device can be detected, reinstall FTDI drivers from http://www.ftdichip.com/Drivers/D2XX.htm .    
  * HW server service of quartus request only one time programmer from Arrow DLLs.  In case of dynamically connect/disconnect FTDI programmer or other FTDI based boards it's sometimes needed to restart HW server service of Quartus to link again to the correct FTDI.  
 
-For problems on Windows, please check Troubleshooting Guide and use Diagnostic program, available on <a href="http://www.google.com">Arrow_USB_Programmer Setup Libraries Download Area. </a>  
+For problems on Windows, please check Troubleshooting Guide and use Diagnostic program, available on <a href="http://www.google.com">Arrow_USB_Programmer Setup Libraries Download Area. </a>   
+
+__Linux__  
+Be sure you have the right permissions for doing as follows.   
+
+   1. Copy the file libjtag_hw_arrow.so to the directory linux64 of thw Quartus installation directory e.g. /usr/local/intelFPGA_lite/19.1/quartus/linux64 .   
+  2. Make sure the Arrow USB Programmer is not linked to a virtual COM port.   
+     a. Please check readme of the download for more detailed instructions  
+
+The frequency of the JTAG clock TCK can be configured using an additional configuration file. The programmer hardware library searches the configuration data using different file names at two different locations.   
+
+   1. as ".arrow_usb_blaster.conf" in the home directory of the user who has started the JTAG demon. This possibility is intended to set the frequency for an individual user or project.  
+   2. as "arrow_usb_blaster.conf" under "/etc" if it was not found in the home directory. This is to change the settings globally.   
+ 
+If no configuration file is found the default setting is used which is 20 MHz.    
+
+If there is the need to change the JTAG clock frequency, copy the file "arrow_usb_blaster.conf" and adjust the frequency to your needs.   
+
+The programmer shared library uses the FTDI library libftd2xx version 1.4.8 which is statically linked.    
+
+The programmer shared library for Linux has been developed and tested under Ubuntu 16.04 LTS. However it should also work with other Linux distributions.   
+
 
