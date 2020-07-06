@@ -30,7 +30,18 @@ Default JTAG Speed with driver Version 2.4 is 20 MHz.
 | USB controller  | Maximum Frequency  | Other valid frequencies |
 | :------------ |:---------------|:-----|
 | FT2232D      | 6 MHz | 3 MHz, 2 MHz, 1.5 MHz, 1.2 MHz … 92 Hz|
-| FT2232H      | 20 MHz         |15 MHz, 10 MHz, 7.5 MHz, 6 MHz … 460 Hz|
+| FT2232H      | 20 MHz         |15 MHz, 10 MHz, 7.5 MHz, 6 MHz … 460 Hz|  
+Change on Linux:
+
+* Change via Quartus Tools or ".arrow_usb_blaster.conf" file, see install instructions    
+
+Change on Windows    
+
+*Change via Quartus Tools or change registry:  
+ Open Registry Editor on section: HKEY_LOCAL_MACHINE\SOFTWARE\   
+ Browse to Altera Corporation\JTAGServer\Hardware_Arrow_USB_Blaster   
+ Change value from TckFrequency   
+*See also PDF included in "C:\Program Files\Arrow\Arrow USB Blaster" installation   
 
 
 <p align="center"><img src="https://user-images.githubusercontent.com/59302789/73149408-3344ee80-40e7-11ea-8ace-aa5fbcfac81f.png" alt="Windows" width="360" height="200"/> </p>      
