@@ -11,6 +11,14 @@
   Windows
   Linux  
 * Revision change history      
+**Important Note**  
+Modules produced after June 2020 are no longer compatible with the older drivers.
+
+Please install driver version 2.4 or newer
+
+See also driver revision change history: Revisionchangehistory
+
+Download Setup Files
 
 By default, columns are left aligned. You can specify the alignment of any column by adding colons into each column of the header row separator, on the left (for left alignment), right (for right alignment), or both sides (for center alignmnent).
 
